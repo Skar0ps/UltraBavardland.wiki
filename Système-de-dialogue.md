@@ -2,18 +2,18 @@
 
 Le système de dialogue contient **3 classes** principales:
 
-* Condition : Prérequis à atteindre, par exemple trouver un objet spécifique. Représenté dans un dictionnaire sous la forme `String:bool`
-* Replique : Ligne de dialogue, elle contient le texte, le parleur, et enfin une Liste de condition qui doit être remplie avant de pouvoir voir la ligne de dialogue.
-* Conversation : Liste de Replique, qui contient une Liste de condition devant être remplie pour être déclenché.
+* **Condition** : Prérequis à atteindre, par exemple trouver un objet spécifique. Représenté dans un dictionnaire sous la forme `String:bool`
+* **Réplique** : Ligne de dialogue, elle contient le texte, le parleur, et enfin une Liste de condition qui doit être remplie avant de pouvoir voir la ligne de dialogue.
+* **Conversation** : Liste de Replique, qui contient une Liste de condition devant être remplie pour être déclenché.
 
 ## Fonctionnement
 
-Un PNJ (Personnage Non Joueur) sera en possession d'une liste de `Conversation` possibles. 
+Un PNJ (Personnage Non Joueur) sera en possession d'une liste de **Conversation** possibles. 
 Les conversations dans cette liste seront en rapport avec ce PNJ en particulier, et seront dans un ordre défini par priorité.
 
 Quand on veut parler avec ce PNJ spécifique, la liste de conversation possible sera filtrée pour n'inclure seulement celles qui ont toutes les conditions remplies.
 
-Conversation a 3 fonctions principales : `start`, `next_line`, `display_bubble`; ainsi que l'index de la ligne actuelle, et la liste de Replique.
+**Conversation** a 3 fonctions principales : `start`, `next_line`, `display_bubble`; ainsi que l'index de la ligne actuelle, et la liste de Replique.
 
 * `start` : Filtre les lignes invalides puis appelle `next_line`
 * `next_line` : Vérifie qu'il y a une ligne qui suit, passe à la ligne suivante, puis appelle `display_bubble` 
