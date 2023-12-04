@@ -30,6 +30,6 @@ Solution trouvée : Créer une fonction `display_bubble` chez chacun des Parleur
 ~~Aucune idée de comment mettre à jour les conditions des conversations. Par exemple, si le joueur gagne un objet, comment est ce que les lignes de dialogue peuvent elles accéder à cette information ?~~ 
 Solution trouvée : Créer une classe DialogueManager avec toutes les conditions qui ont été remplies jusque là, puis quand une conversation doit commencer, check si les conditions sont remplies en vérifiant le DialogueManager avec les conditions du même nom.
 
-## AJOUTS ADDITIONNELS QUI ARRIVENT
+### AJOUTS ADDITIONNELS QUI ARRIVENT
 
 Choix dans les dialogues
