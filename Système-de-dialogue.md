@@ -1,11 +1,10 @@
 ## Définitions
 
-Le système de dialogue contient **5 classes** principales:
+Le système de dialogue contient **3 classes** principales:
 
-* Condition : Prérequis à atteindre, par exemple trouver un objet spécifique.
+* Condition : Prérequis à atteindre, par exemple trouver un objet spécifique. Représenté dans un dictionnaire sous la forme `String:bool`
 * Replique : Ligne de dialogue, elle contient le texte, le parleur, et enfin une Liste de condition qui doit être remplie avant de pouvoir voir la ligne de dialogue.
 * Conversation : Liste de Replique, qui contient une Liste de condition devant être remplie pour être déclenché.
-* ConversationList : Liste de Conversation avec plusieurs fonctions utiles.
 
 ## Fonctionnement
 
