@@ -5,7 +5,7 @@ Le système de dialogue contient **5 classes** principales:
 * Conversation : Liste de Replique, qui contient une Liste de condition devant être remplie pour être déclenché.
 * ConversationList : Liste de Conversation avec plusieurs fonctions utiles.
 
-### FONCTIONNEMENT
+## FONCTIONNEMENT
 
 Un PNJ (Personnage Non Joueur) sera en possession d'une liste de Conversation possibles. 
 Les conversations dans cette liste seront en rapport avec ce PNJ en particulier, et seront dans un ordre défini par priorité.
@@ -19,7 +19,7 @@ Conversation a 3 fonctions principales : `start`, `next_line`, `display_bubble`;
   Si `next_line` n'a pas de ligne suivante, next\_line retournera null
 * `display_bubble` : Appelle le Parleur (accessible depuis une référence dans la ligne de dialogue actuelle) pour qu'il affiche une bulle avec cette ligne de dialogue.
 
-### PROBLEMES ACTUELS
+## PROBLEMES ACTUELS
 
 ~~Je vois pas comment afficher les dialogues quand on passe a la prochaine ligne~~ 
 Solution trouvée : Créer une fonction `display_bubble` chez chacun des Parleurs, appelée a chaque fois que `next_line` change de ligne.
@@ -27,6 +27,6 @@ Solution trouvée : Créer une fonction `display_bubble` chez chacun des Parleur
 ~~Aucune idée de comment mettre à jour les conditions des conversations. Par exemple, si le joueur gagne un objet, comment est ce que les lignes de dialogue peuvent elles accéder à cette information ?~~ 
 Solution trouvée : Créer une classe DialogueManager avec toutes les conditions qui ont été remplies jusque là, puis quand une conversation doit commencer, check si les conditions sont remplies en vérifiant le DialogueManager avec les conditions du même nom.
 
-### AJOUTS ADDITIONNELS QUI ARRIVENT
+## AJOUTS ADDITIONNELS QUI ARRIVENT
 
 Choix dans les dialogues
