@@ -22,8 +22,10 @@ Quand on veut parler avec ce PNJ spécifique, la liste de conversation possible 
 
 ## Problèmes
 
-~~Je vois pas comment afficher les dialogues quand on passe a la prochaine ligne~~ 
+~~Je vois pas comment afficher les dialogues quand on passe a la prochaine ligne~~
+
 Solution trouvée : Créer une fonction `display_bubble` chez chacun des Parleurs, appelée a chaque fois que `next_line` change de ligne.
 
-~~Aucune idée de comment mettre à jour les conditions des conversations. Par exemple, si le joueur gagne un objet, comment est ce que les lignes de dialogue peuvent elles accéder à cette information ?~~ 
+~~Aucune idée de comment mettre à jour les conditions des conversations. Par exemple, si le joueur gagne un objet, comment est ce que les lignes de dialogue peuvent elles accéder à cette information ?~~
+
 Solution trouvée : Créer une classe DialogueManager avec toutes les conditions qui ont été remplies jusque là, puis quand une conversation doit commencer, check si les conditions sont remplies en vérifiant le DialogueManager avec les conditions du même nom.
