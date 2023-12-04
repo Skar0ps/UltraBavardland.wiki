@@ -1,6 +1,3 @@
-Système de dialogue
--------------------
-
 Le système de dialogue contient **5 classes** principales:
 
 * Condition : Prérequis à atteindre, par exemple trouver un objet spécifique.
