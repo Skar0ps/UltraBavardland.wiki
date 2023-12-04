@@ -8,7 +8,7 @@ Le système de dialogue contient **3 classes** principales:
 
 ## Fonctionnement
 
-Un PNJ (Personnage Non Joueur) sera en possession d'une liste de Conversation possibles. 
+Un PNJ (Personnage Non Joueur) sera en possession d'une liste de `Conversation` possibles. 
 Les conversations dans cette liste seront en rapport avec ce PNJ en particulier, et seront dans un ordre défini par priorité.
 
 Quand on veut parler avec ce PNJ spécifique, la liste de conversation possible sera filtrée pour n'inclure seulement celles qui ont toutes les conditions remplies.
